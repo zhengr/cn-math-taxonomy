@@ -10235,6 +10235,162 @@
    "tz_difficulty": 1.0,
    "grade_id": 131,
    "at": "2026-11-28T08:20:47.911443+00:00"
+  },
+  "81104cd60a25bbdaf2f83389b0e5d0d0": {
+   "tz_id": 29102999,
+   "topicId": "cnm_p130",
+   "qid": "cnm_p130_q7",
+   "source": "人教新版四年级下册《8.2 条形统计图》2021年同步练习卷",
+   "year": 2021,
+   "paper_type": "37",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 2.0,
+   "grade_id": 141,
+   "at": "2026-11-29T07:53:28.191527+00:00"
+  },
+  "9d326485e818925e87f3c453b0d2acb6": {
+   "tz_id": 19479339,
+   "topicId": "cnm_039",
+   "qid": "cnm_039_q7",
+   "source": "暑假作业 七年级数学 沪科版 作业21",
+   "year": 2018,
+   "paper_type": "37",
+   "tz_question_type": "填空题",
+   "tz_difficulty": 3.0,
+   "grade_id": 201,
+   "at": "2026-11-29T07:53:47.359980+00:00"
+  },
+  "9f2a7981a5921dae9e078d5cca34703a": {
+   "tz_id": 19491693,
+   "topicId": "cnm_039",
+   "qid": "cnm_039_q8",
+   "source": "四川省成都市大弯至佳实验学校17-18学年下期七年级入学考试(数学)",
+   "year": 2018,
+   "paper_type": "37",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 3.0,
+   "grade_id": 201,
+   "at": "2026-11-29T07:53:47.361377+00:00"
+  },
+  "eef37ac8e7cdb30fde5e4044bcb86c81": {
+   "tz_id": 30346461,
+   "topicId": "cnm_h269",
+   "qid": "cnm_h269_q5",
+   "source": "高二综合检测卷",
+   "year": 2022,
+   "paper_type": "38",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 30300,
+   "at": "2026-11-29T07:53:55.237757+00:00"
+  },
+  "fa947bfe51c59361fe2111544f594f7b": {
+   "tz_id": 30346715,
+   "topicId": "cnm_h269",
+   "qid": "cnm_h269_q6",
+   "source": "第一部分  单元检测卷  第十八单元  独立性检验问题",
+   "year": 2022,
+   "paper_type": "38",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 30300,
+   "at": "2026-11-29T07:53:55.238371+00:00"
+  },
+  "aaa8777f46406b09cd64b28c55876be2": {
+   "tz_id": 19562732,
+   "topicId": "cnm_040",
+   "qid": "cnm_040_q5",
+   "source": "大庆市景园中学初一下期中考试(数学)",
+   "year": 2018,
+   "paper_type": "35",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 1.0,
+   "grade_id": 201,
+   "at": "2026-11-29T07:54:03.988177+00:00"
+  },
+  "f75ec68445acd60609d19903ce4c7fb1": {
+   "tz_id": 20039162,
+   "topicId": "cnm_040",
+   "qid": "cnm_040_q6",
+   "source": "大庆一中初中初一年级下学期期中考试（2017级）(数学)",
+   "year": 2018,
+   "paper_type": "35",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 2.0,
+   "grade_id": 201,
+   "at": "2026-11-29T07:54:03.988884+00:00"
+  },
+  "c61d0b819e0c7d05acde9035155e0589": {
+   "tz_id": 31488616,
+   "topicId": "cnm_h184",
+   "qid": "cnm_h184_q5",
+   "source": "gzbst专题四直线与圆锥曲线的综合问题",
+   "year": 2022,
+   "paper_type": "38",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 30100,
+   "at": "2026-11-29T07:54:11.776583+00:00"
+  },
+  "981222893fa7cddc6dfca66c5f05cd11": {
+   "tz_id": 31488724,
+   "topicId": "cnm_h184",
+   "qid": "cnm_h184_q6",
+   "source": "gzbst高二数学选择性必修第一册北师大版第二章圆锥曲线1椭圆1.1椭圆及其标准方程",
+   "year": 2022,
+   "paper_type": "38",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 30100,
+   "at": "2026-11-29T07:54:11.777168+00:00"
+  },
+  "eb14e5c0151c838936258d7157abd21f": {
+   "tz_id": 40768872,
+   "topicId": "cnm_h270",
+   "qid": "cnm_h270_q5",
+   "source": "2023-2024学年福建省德化一中、永安一中、漳平一中三校协作体高二（下）联考数学试卷（5月份）",
+   "year": 2024,
+   "paper_type": "37",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 30300,
+   "at": "2026-11-29T07:54:12.600352+00:00"
+  },
+  "ed110e7e4a4ed5b6190016de19073bbf": {
+   "tz_id": 40831704,
+   "topicId": "cnm_h270",
+   "qid": "cnm_h270_q6",
+   "source": "2023-2024学年江西省宜春市丰城中学高三（上）开学数学试卷",
+   "year": 2024,
+   "paper_type": "37",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 30300,
+   "at": "2026-11-29T07:54:12.600932+00:00"
+  },
+  "429c4aedf2c3709c321bc8bcfa0d957a": {
+   "tz_id": 29020323,
+   "topicId": "cnm_p227",
+   "qid": "cnm_p227_q7",
+   "source": "人教新版三年级上册《8.3 分数的简单应用》2021年同步练习卷",
+   "year": 2021,
+   "paper_type": "37",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 2.0,
+   "grade_id": 131,
+   "at": "2026-11-29T07:54:19.914284+00:00"
+  },
+  "2f94afed8b76689d02f306a0eba3c04a": {
+   "tz_id": 34830551,
+   "topicId": "cnm_p227",
+   "qid": "cnm_p227_q8",
+   "source": "2024-2025学年河北省邯郸市魏县三年级（上）期中数学试卷",
+   "year": 2025,
+   "paper_type": "35",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 131,
+   "at": "2026-11-29T07:54:19.914944+00:00"
   }
  },
  "runs": [
@@ -10529,6 +10685,21 @@
     "latex-array": 4,
     "type:多选题": 4,
     "choice-dup": 2,
+    "choice-arity": 1
+   },
+   "quota_remaining": 4
+  },
+  {
+   "at": "2026-11-29T07:54:21.006696+00:00",
+   "budget": 145,
+   "spent": 146,
+   "imported": 13,
+   "skipped": {
+    "latex-array": 6,
+    "type:多选题": 4,
+    "no-explanation": 25,
+    "choice-dup": 3,
+    "fig-ref": 3,
     "choice-arity": 1
    },
    "quota_remaining": 4
