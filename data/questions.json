@@ -320287,5 +320287,271 @@
     ],
     "answer": "A",
     "explanation": "1 若 mx=my , m=0 时,两边除以 0 无意义,故 1 错误; 2 若 x=y ,两边都乘以 m ,得 mx=my ,故 2 正确; 3 若 |a|=-a ,则 aleqslant 0 ,故 3 错误; 4 若 -ab^2m 与 2a^nb⁶ 是同类项, n=1 , m=3 ,得 mn=3 ,故 4 正确; 5 若 a 、 b 互为相反数, a=b=0 时,故 5 错误; 6 若关于 x , y 的代数式 (-3kxy+3y)+(9xy-8x+1) 中不含有二次项, -3k+9=0 ,得 k=3 ,故 6 正确; 故选: A . 根据等式的性质,等式的两边同时加上或减去同一个数或字母…"
+  },
+  {
+    "id": "cnm_041_q7",
+    "topicId": "cnm_041",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "如果x=1是关于x的方程5x+2m+7=0的解,则m的值是()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "-1"
+      },
+      {
+        "key": "B",
+        "text": "1"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "-6"
+      }
+    ],
+    "answer": "D",
+    "explanation": "because x=1是方程5x+2m+7=0的解, therefore 5× 1+2m+7=0, therefore m=-6. 故选:D."
+  },
+  {
+    "id": "cnm_041_q8",
+    "topicId": "cnm_041",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "若关于x的方程3-a-x=0的解和方程2(x-1)+1=3的解相同,则a的值为()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "7"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "1"
+      },
+      {
+        "key": "D",
+        "text": "-1"
+      }
+    ],
+    "answer": "C",
+    "explanation": "解方程2(x-1)+1=3得:x=2, 把x=2代入3-a-x=0得:3-a-2=0, 解得:a=1. 故选:C."
+  },
+  {
+    "id": "cnm_h180_q5",
+    "topicId": "cnm_h180",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "在一个钟面上,时针长 2 厘米,分针长 3 厘米,从 8 : 00 到 10 : 00 ,分针扫过的面积是 ()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "28.26cm²"
+      },
+      {
+        "key": "B",
+        "text": "37.68cm²"
+      },
+      {
+        "key": "C",
+        "text": "56.52cm²"
+      }
+    ],
+    "answer": "C",
+    "explanation": "3.14×3²×2 , =3.14×9×2 , =56.52(平方厘米) , 答:分针扫过的面积是 56.52 平方厘米. 故选: C. 从 8 : 00 到 10 : 00 分针正好转了 2 圈,又因分针长 3 厘米,即分针所经过的圆的半径是 3 厘米,从而利用圆的面积公式即可求出分针扫过的面积. 解答此题的关键是明白,从 8 : 00 到 10 : 00 分针正好转了 2 圈,分针“扫过”的面积就是半径为 3 厘米的圆的面积."
+  },
+  {
+    "id": "cnm_042_q7",
+    "topicId": "cnm_042",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列合并同类项正确的是 ()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "2x+2y=4xy"
+      },
+      {
+        "key": "B",
+        "text": "7x²-5x²=2"
+      },
+      {
+        "key": "C",
+        "text": "3+4ab=7ab"
+      },
+      {
+        "key": "D",
+        "text": "2m²n-m²n=m²n"
+      }
+    ],
+    "answer": "D",
+    "explanation": "A 、 2x 与 2y 不是同类项,所以不能合并,故本选项不合题意; B 、 7x²-5x²=2x² ,故本选项不合题意; C 、 3 与 4ab 不是同类项,所以不能合并,故本选项不合题意; D 、 2m²n-m²n=m²n ,故本选项符合题意; 故选: D. 在合并同类项时,系数相加减,字母及其指数不变,据此判断即可. 本题主要考查了合并同类项,熟记合并同类项法则是解答本题的关键."
+  },
+  {
+    "id": "cnm_042_q8",
+    "topicId": "cnm_042",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "下列计算正确的是 ()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "2a-a=1"
+      },
+      {
+        "key": "B",
+        "text": "2a+3b=5ab"
+      },
+      {
+        "key": "C",
+        "text": "a+a²=a³"
+      },
+      {
+        "key": "D",
+        "text": "2ab-3ab=-ab"
+      }
+    ],
+    "answer": "D",
+    "explanation": "A 、 2a-a=a ,故此选项错误; B 、 2a+3b 无法计算,故此选项错误; C 、 a+a² 无法计算,故此选项错误; D 、 2ab-3ab=-ab ,故此选项正确. 故选: D. 直接利用合并同类项法则计算得出答案. 此题主要考查了合并同类项,正确合并同类项是解题关键."
+  },
+  {
+    "id": "cnm_h271_q5",
+    "topicId": "cnm_h271",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "为了统计某班同学零花钱使用情况,一般要经历 () 步骤.",
+    "choices": [
+      {
+        "key": "A",
+        "text": "数据收集--整理---分析--描述"
+      },
+      {
+        "key": "B",
+        "text": "数据收集--分析---整理--描述"
+      },
+      {
+        "key": "C",
+        "text": "数据整理---收集---分析--描述"
+      },
+      {
+        "key": "D",
+        "text": "数据整理--分析---收集--描述"
+      }
+    ],
+    "answer": "A",
+    "explanation": "为了统计某班同学零花钱使用情况,一般要经历数据收集--整理---分析--描述步骤. 故选: A. 根据数据收集和整理的方法,数据的收集和整理一般要经过:数据收集,然后进行整理,进而根据数据整理的知识进行分析,然后进行描述;由此选择即可. 此题考查了设计统计活动,明确数据收集和整理的方法,是解答此题的关键."
+  },
+  {
+    "id": "cnm_043_q5",
+    "topicId": "cnm_043",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "方程-3(★-9)=5x-1,★处被盖住了一个数字,已知方程的解是x=5,那么★处的数字是()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      }
+    ],
+    "answer": "A",
+    "explanation": "将x=5代入方程,得:-3(★-9)=25-1, 解得:★=1, 即★处的数字是1, 故选:A."
+  },
+  {
+    "id": "cnm_043_q6",
+    "topicId": "cnm_043",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "在等式S=(1/2)(a+b)h中,已知a=3,h=4,S=16,则b等于()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "3"
+      },
+      {
+        "key": "C",
+        "text": "5"
+      },
+      {
+        "key": "D",
+        "text": "7"
+      }
+    ],
+    "answer": "C",
+    "explanation": "将a=3,h=4,S=16代入等式得:16=(1/2)× (3+b)× 4, 解得:b=5. 故选C."
+  },
+  {
+    "id": "cnm_h102_q7",
+    "topicId": "cnm_h102",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "复数z=(m-2013)+(m-1)i表示纯虚数时,实数m为()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "-1"
+      },
+      {
+        "key": "C",
+        "text": "2013"
+      },
+      {
+        "key": "D",
+        "text": "-2013"
+      }
+    ],
+    "answer": "C",
+    "explanation": "试题分析:根据题意,由于复数z=(m-2013)+(m-1)i表示纯虚数,实部为零,虚部不为零,则可知m=2013,故选C. 考点:纯虚数的概念"
+  },
+  {
+    "id": "cnm_h102_q8",
+    "topicId": "cnm_h102",
+    "difficulty": "basic",
+    "type": "choice",
+    "prompt": "复数z= i + i 2 + i 3 + i 4 的值是 ()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "-1"
+      },
+      {
+        "key": "B",
+        "text": "0"
+      },
+      {
+        "key": "C",
+        "text": "1"
+      },
+      {
+        "key": "D",
+        "text": "i"
+      }
+    ],
+    "answer": "B",
+    "explanation": "试题分析:∵ i + i 2 + i 3 + i 4 =i-1-i+1=0,∴选B 考点:本题考查了虚数i的性质"
   }
 ]
