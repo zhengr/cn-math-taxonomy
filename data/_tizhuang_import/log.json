@@ -10703,6 +10703,90 @@
    "tz_difficulty": 1.0,
    "grade_id": 601,
    "at": "2026-12-01T16:33:14.876222+00:00"
+  },
+  "b079653ffd7697662808db215d0b93bd": {
+   "tz_id": 38912046,
+   "topicId": "cnm_h259",
+   "qid": "cnm_h259_q7",
+   "source": "2023-2024学年河南省南阳市邓州市三年级（上）期中数学试卷",
+   "year": 2024,
+   "paper_type": "35",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 30300,
+   "at": "2026-12-02T21:57:04.541127+00:00"
+  },
+  "b83afbf2a3b79d9b989edb9747c499dc": {
+   "tz_id": 39157335,
+   "topicId": "cnm_h259",
+   "qid": "cnm_h259_q8",
+   "source": "2022-2023学年浙江省温州市瑞安市三年级（上）期中数学试卷",
+   "year": 2023,
+   "paper_type": "35",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 30300,
+   "at": "2026-12-02T21:57:04.541566+00:00"
+  },
+  "79accfc436428c0e4477e944251759e4": {
+   "tz_id": 37175923,
+   "topicId": "cnm_p220",
+   "qid": "cnm_p220_q5",
+   "source": "2022-2023学年河南省濮阳市南乐县二年级（上）期末数学试卷",
+   "year": 2023,
+   "paper_type": "34",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 122,
+   "at": "2026-12-02T21:57:06.162110+00:00"
+  },
+  "7bb374c5c1c6d00932988637080161a0": {
+   "tz_id": 37240560,
+   "topicId": "cnm_043",
+   "qid": "cnm_043_q7",
+   "source": "2024-2025学年湖南省衡阳市耒阳市正源学校七年级（上）开学数学试卷",
+   "year": 2025,
+   "paper_type": "37",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 3.0,
+   "grade_id": 201,
+   "at": "2026-12-02T21:57:10.411984+00:00"
+  },
+  "7d85240f08376ef445af02c7260afae4": {
+   "tz_id": 37298028,
+   "topicId": "cnm_043",
+   "qid": "cnm_043_q8",
+   "source": "2024-2025学年安徽省阜阳市阜南五中七年级（上）期中数学试卷",
+   "year": 2025,
+   "paper_type": "35",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 201,
+   "at": "2026-12-02T21:57:10.413374+00:00"
+  },
+  "058b0afa73571b13687056429aca3350": {
+   "tz_id": 33500346,
+   "topicId": "cnm_045",
+   "qid": "cnm_045_q5",
+   "source": "2024-2025学年山东省潍坊市安丘市多校联考七年级（上）月考数学试卷（12月份）",
+   "year": 2025,
+   "paper_type": "36",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 201,
+   "at": "2026-12-02T21:57:31.829134+00:00"
+  },
+  "07243d42deb2585563634833796e095b": {
+   "tz_id": 33550994,
+   "topicId": "cnm_045",
+   "qid": "cnm_045_q6",
+   "source": "2023-2024学年甘肃省武威七中七年级（上）期末数学试卷",
+   "year": 2024,
+   "paper_type": "34",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 201,
+   "at": "2026-12-02T21:57:31.829679+00:00"
   }
  },
  "runs": [
@@ -11039,6 +11123,20 @@
     "no-explanation": 27,
     "latex-array": 3,
     "type:多选题": 3,
+    "choice-dup": 2,
+    "choice-arity": 1
+   },
+   "quota_remaining": 4
+  },
+  {
+   "at": "2026-12-02T21:57:49.790535+00:00",
+   "budget": 145,
+   "spent": 146,
+   "imported": 7,
+   "skipped": {
+    "no-explanation": 35,
+    "latex-array": 4,
+    "type:多选题": 4,
     "choice-dup": 2,
     "choice-arity": 1
    },

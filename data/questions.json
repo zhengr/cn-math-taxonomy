@@ -320553,5 +320553,186 @@
     ],
     "answer": "B",
     "explanation": "试题分析:∵ i + i 2 + i 3 + i 4 =i-1-i+1=0,∴选B 考点:本题考查了虚数i的性质"
+  },
+  {
+    "id": "cnm_h259_q7",
+    "topicId": "cnm_h259",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "分针走10小格,秒针走()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "1000小格"
+      },
+      {
+        "key": "B",
+        "text": "100小格"
+      },
+      {
+        "key": "C",
+        "text": "10圈"
+      }
+    ],
+    "answer": "C",
+    "explanation": "分针走10小格,秒针走10圈。 故选:C。"
+  },
+  {
+    "id": "cnm_h259_q8",
+    "topicId": "cnm_h259",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "小明9:10到电影院时,电影已经播放20分钟了,电影是()开始的",
+    "choices": [
+      {
+        "key": "A",
+        "text": "9:00"
+      },
+      {
+        "key": "B",
+        "text": "8:50"
+      },
+      {
+        "key": "C",
+        "text": "9:30"
+      },
+      {
+        "key": "D",
+        "text": "8:40"
+      }
+    ],
+    "answer": "B",
+    "explanation": "9时10分-20分钟=8时50分 答:电影是8时50分开始放映的。 故选:B。"
+  },
+  {
+    "id": "cnm_p220_q5",
+    "topicId": "cnm_p220",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "时针刚过10,分针指着1,这时的时刻是()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "10:01"
+      },
+      {
+        "key": "B",
+        "text": "10:05"
+      },
+      {
+        "key": "C",
+        "text": "10:10"
+      }
+    ],
+    "answer": "B",
+    "explanation": "时针刚过10,就是10时多,分针指着1,就是5分钟,所以这时的时刻是10:05。 答:这时的时刻是10:05。 故选:B。"
+  },
+  {
+    "id": "cnm_043_q7",
+    "topicId": "cnm_043",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "2:x=12:2.4,x=()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "40"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "0.4"
+      },
+      {
+        "key": "D",
+        "text": "1"
+      }
+    ],
+    "answer": "C",
+    "explanation": "because 2:x=12:2.4, therefore 12x=2.4× 2, therefore x=0.4. 故选:C."
+  },
+  {
+    "id": "cnm_043_q8",
+    "topicId": "cnm_043",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "解方程(x-1/2)=1-(2x+1/6),去分母后正确的是()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "3(x-1)=1-(2x+1)"
+      },
+      {
+        "key": "B",
+        "text": "3(x-1)=6-(2x+1)"
+      },
+      {
+        "key": "C",
+        "text": "3x-1=1-(2x+1)"
+      },
+      {
+        "key": "D",
+        "text": "3(x-1)=6-2x+1"
+      }
+    ],
+    "answer": "B",
+    "explanation": "(x-1/2)=1-(2x+1/6), 两边同时乘以6,去分母得:3(x-1)=6-(2x+1), 故选:B."
+  },
+  {
+    "id": "cnm_045_q5",
+    "topicId": "cnm_045",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列方程移项、系数化为1正确的是()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "由3+x=5,得x=5+3"
+      },
+      {
+        "key": "B",
+        "text": "由2x+3=x+7,得2x+x=7+3"
+      },
+      {
+        "key": "C",
+        "text": "由7x=-4,得x=-(7/4)"
+      },
+      {
+        "key": "D",
+        "text": "由(1/2)y=2,得y=4"
+      }
+    ],
+    "answer": "D",
+    "explanation": "A、由3+x=5,得x=5-3,故选项错误,不符合题意; B、由2x+3=x+7,得2x-x=7-3,故选项错误,不符合题意; C、由7x=-4,得x=-(4/7),故选项错误,不符合题意; D、由(1/2)y=2,得y=4,故选项正确,符合题意. 故选:D."
+  },
+  {
+    "id": "cnm_045_q6",
+    "topicId": "cnm_045",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列方程变形正确的是()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "方程(x-1/2)-(x/5)=1化成5(x-1)-2x=1"
+      },
+      {
+        "key": "B",
+        "text": "方程3-x=2-5(x-1),去括号,得3-x=2x-15"
+      },
+      {
+        "key": "C",
+        "text": "方程3x-2=2x+1移项得3x-2x=1+2"
+      },
+      {
+        "key": "D",
+        "text": "方程(2/3)t=(3/2),未知数系数化为1,得t=1"
+      }
+    ],
+    "answer": "C",
+    "explanation": "A.方程(x-1/2)-(x/5)=1化成5(x-1)-2x=10,不符合题意; B.方程3-x=2-5(x-1),去括号,得3-x=2-5x+5,不符合题意; C.方程3x-2=2x+1移项得3x-2x=1+2,符合题意; D.方程(2/3)t=(3/2),未知数系数化为1,得t=(9/4),不符合题意; 故选:C."
   }
 ]
