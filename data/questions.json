@@ -320950,5 +320950,140 @@
     ],
     "answer": "D",
     "explanation": "由2sin θ -cos θ =0可得tan θ =(1/2), 则(cosθ+sinθ/cosθ-sinθ)=(1+tanθ/1-tanθ)=(1+(1/2)/1-(1/2))=3. 故选:D."
+  },
+  {
+    "id": "cnm_050_q5",
+    "topicId": "cnm_050",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "四棱柱中,棱的条数是()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "8"
+      },
+      {
+        "key": "B",
+        "text": "10"
+      },
+      {
+        "key": "C",
+        "text": "12"
+      },
+      {
+        "key": "D",
+        "text": "14"
+      }
+    ],
+    "answer": "C",
+    "explanation": "四棱柱中,共由12条棱. 故选:C."
+  },
+  {
+    "id": "cnm_050_q6",
+    "topicId": "cnm_050",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列说法:1柱体的两个底面一样大;2圆柱、圆锥的底面都是圆;3棱柱的底面是四边形;4长方体一定是柱体;5直棱柱的侧面一定是长方形.其中正确的个数是()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "2个"
+      },
+      {
+        "key": "B",
+        "text": "3个"
+      },
+      {
+        "key": "C",
+        "text": "4个"
+      },
+      {
+        "key": "D",
+        "text": "5个"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1柱体包括圆柱、棱柱;therefore 柱体的两个底面一样大;故此选项正确, 2圆柱、圆锥的底面都是圆,正确; 3棱柱的底面可以为任意多边形,错误; 4长方体符合柱体的条件,一定是柱体,正确; 5直棱柱不管从哪个侧面看都是长方形,正确; 共有4个正确. 故选:C."
+  },
+  {
+    "id": "cnm_244_q7",
+    "topicId": "cnm_244",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列图形中,绕某个点旋转180°能与自身重合的有1正方形 2长方形 3等边三角形4线段 5角()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "5个"
+      },
+      {
+        "key": "B",
+        "text": "2个"
+      },
+      {
+        "key": "C",
+        "text": "4个"
+      },
+      {
+        "key": "D",
+        "text": "3个"
+      }
+    ],
+    "answer": "D",
+    "explanation": "所有的平行四边形绕对角线的交点旋转180°后都能与原图形重合,所以12正确; 线段绕中点旋转180°能与原图形重合,4正确. ∴绕某个点旋转180°后,能与自身重合的有1正方形2长方形4线段共3个. 故选D. 依据中心对称图形的定义即可求解."
+  },
+  {
+    "id": "cnm_h032_q7",
+    "topicId": "cnm_h032",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列关系式中正确的是()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "sin11°<cos10°<sin168°"
+      },
+      {
+        "key": "B",
+        "text": "sin168°<sin11°<cos10°"
+      },
+      {
+        "key": "C",
+        "text": "sin11°<sin168°<cos10°"
+      },
+      {
+        "key": "D",
+        "text": "sin168°<cos10°<sin11°"
+      }
+    ],
+    "answer": "C",
+    "explanation": "∵sin168°=sin(180°-12°)=sin12°, cos10°=sin(90°-10°)=sin80°. 又∵y=sinx在x∈[0, ]上是增函数, ∴sin11°<sin12°<sin80°,即sin11°<sin168°<cos10°. 故选:C. 先根据诱导公式得到sin168°=sin12°和cos10°=sin80°,再结合正弦函数的单调性可得到sin11°<sin12°<sin80°从而可确定答案."
+  },
+  {
+    "id": "cnm_h032_q8",
+    "topicId": "cnm_h032",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "下列关系式中正确的是()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "sin 11°<cos 10°<sin 168°"
+      },
+      {
+        "key": "B",
+        "text": "sin 168°<sin 11°<cos 10°"
+      },
+      {
+        "key": "C",
+        "text": "sin 11°<sin 168°<cos 10°"
+      },
+      {
+        "key": "D",
+        "text": "sin 168°<cos 10°<sin 11°"
+      }
+    ],
+    "answer": "C",
+    "explanation": "∵sin 168°=sin(180°-12°)=sin 12°, cos 10°=sin(90°-10°)=sin 80°. 又∵g(x)=sin x在x∈[0, ]上是增函数, ∴sin 11°<sin 12°<sin 80°, 即sin 11°<sin 168°<cos 10°. 故选C. 利用诱导公式将sin 168°转化为sin 12°,cos 10°转化为sin 80°.利用g(x)=sin x在x∈[0, ]上是增函数,即可得到答案."
   }
 ]
