@@ -321085,5 +321085,59 @@
     ],
     "answer": "C",
     "explanation": "∵sin 168°=sin(180°-12°)=sin 12°, cos 10°=sin(90°-10°)=sin 80°. 又∵g(x)=sin x在x∈[0, ]上是增函数, ∴sin 11°<sin 12°<sin 80°, 即sin 11°<sin 168°<cos 10°. 故选C. 利用诱导公式将sin 168°转化为sin 12°,cos 10°转化为sin 80°.利用g(x)=sin x在x∈[0, ]上是增函数,即可得到答案."
+  },
+  {
+    "id": "cnm_245_q5",
+    "topicId": "cnm_245",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "已知点P是等边△ ABC的边BC上的一点,若∠ APC=104^°,则在以线段AP,BP,CP为边的三角形中,最小内角的大小为()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "14^°"
+      },
+      {
+        "key": "B",
+        "text": "16^°"
+      },
+      {
+        "key": "C",
+        "text": "24^°"
+      },
+      {
+        "key": "D",
+        "text": "26^°"
+      }
+    ],
+    "answer": "B",
+    "explanation": "如图,过点P作PD ∥ AB交AC于点D,过点PE ∥ AC交AB于点E, 则四边形AEPD为平行四边形, therefore DP=AE, because △ ABC为等边三角形, therefore ∠ B=∠ C=∠ BAC=60^°, because PD ∥ AB, therefore ∠ CPD=∠ B=60^°,∠ CDP=∠ BAC=60^°, therefore △ CDP为等边三角形, therefore CP=DP=CD, therefore CP=DP=AE, because PE ∥ AC, therefore ∠ BEP=∠ BAC=60^°,∠ BPE=∠ C=6…"
+  },
+  {
+    "id": "cnm_245_q6",
+    "topicId": "cnm_245",
+    "difficulty": "standard",
+    "type": "choice",
+    "prompt": "有一个正n边形旋转90^°后与自身重合,则n的值可能为()",
+    "choices": [
+      {
+        "key": "A",
+        "text": "6"
+      },
+      {
+        "key": "B",
+        "text": "9"
+      },
+      {
+        "key": "C",
+        "text": "12"
+      },
+      {
+        "key": "D",
+        "text": "15"
+      }
+    ],
+    "answer": "C",
+    "explanation": "A.正六边形旋转90^°后不能与自身重合,不合题意; B.正九边形旋转90^°后不能与自身重合,不合题意; C.正十二边形旋转90^°后能与自身重合,符合题意; D.正十五边形旋转90^°后不能与自身重合,不合题意; 故选:C."
   }
 ]

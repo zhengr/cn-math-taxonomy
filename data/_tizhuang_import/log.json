@@ -10943,6 +10943,30 @@
    "tz_difficulty": 3.0,
    "grade_id": 501,
    "at": "2026-12-05T08:19:41.274228+00:00"
+  },
+  "cca415c431ea36ac25cf8c775686f9ee": {
+   "tz_id": 39803629,
+   "topicId": "cnm_245",
+   "qid": "cnm_245_q5",
+   "source": "2023年山东省滨州市中考数学试卷",
+   "year": 2023,
+   "paper_type": "39",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 401,
+   "at": "2026-12-06T08:05:05.398491+00:00"
+  },
+  "de44e3b069d259a61c7c53dd671a8d0d": {
+   "tz_id": 40362102,
+   "topicId": "cnm_245",
+   "qid": "cnm_245_q6",
+   "source": "2023-2024学年广东省惠州市惠东县吉隆实验学校九年级（上）期末数学模拟试卷",
+   "year": 2024,
+   "paper_type": "32",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 401,
+   "at": "2026-12-06T08:05:05.399266+00:00"
   }
  },
  "runs": [
@@ -11324,6 +11348,20 @@
     "choice-dup": 2,
     "choice-arity": 1,
     "fig-ref": 1
+   },
+   "quota_remaining": 4
+  },
+  {
+   "at": "2026-12-06T08:05:08.525318+00:00",
+   "budget": 145,
+   "spent": 146,
+   "imported": 2,
+   "skipped": {
+    "latex-array": 7,
+    "type:多选题": 5,
+    "no-explanation": 38,
+    "choice-dup": 2,
+    "choice-arity": 1
    },
    "quota_remaining": 4
   }
