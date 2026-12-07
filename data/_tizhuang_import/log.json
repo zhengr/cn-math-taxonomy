@@ -10967,6 +10967,102 @@
    "tz_difficulty": 2.0,
    "grade_id": 401,
    "at": "2026-12-06T08:05:05.399266+00:00"
+  },
+  "dbcd3a2b2b3a87c211c2b20ee74812b7": {
+   "tz_id": 28824407,
+   "topicId": "cnm_p238",
+   "qid": "cnm_p238_q5",
+   "source": "人教新版五年级下册《5. 1 图形的运动（三） 》2022年同步练习卷",
+   "year": 2022,
+   "paper_type": "37",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 2.0,
+   "grade_id": 151,
+   "at": "2026-12-07T08:50:20.624337+00:00"
+  },
+  "d34e9d3057f5ee2fbe18c656182c340b": {
+   "tz_id": 28866069,
+   "topicId": "cnm_p238",
+   "qid": "cnm_p238_q6",
+   "source": "人教新版五年级下册《5. 1 图形的运动（三）》2022年同步练习卷（1）",
+   "year": 2022,
+   "paper_type": "37",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 2.0,
+   "grade_id": 151,
+   "at": "2026-12-07T08:50:20.624881+00:00"
+  },
+  "709b347b8595e485e4f8fd35ea90c5a6": {
+   "tz_id": 36887547,
+   "topicId": "cnm_h105",
+   "qid": "cnm_h105_q7",
+   "source": "2023-2024学年江西省宜春市丰城厚一学校高二（上）开学数学试卷",
+   "year": 2024,
+   "paper_type": "37",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 3.0,
+   "grade_id": 601,
+   "at": "2026-12-07T08:50:26.654548+00:00"
+  },
+  "747095197f53a6b4eff165596cc616c5": {
+   "tz_id": 37009252,
+   "topicId": "cnm_h105",
+   "qid": "cnm_h105_q8",
+   "source": "2023-2024学年广东省广州市八区高二（下）期末数学试卷",
+   "year": 2024,
+   "paper_type": "34",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 3.0,
+   "grade_id": 601,
+   "at": "2026-12-07T08:50:26.655203+00:00"
+  },
+  "65fecc7f02110d5d09d0def31f96ffe4": {
+   "tz_id": 18288686,
+   "topicId": "cnm_050",
+   "qid": "cnm_050_q7",
+   "source": "2017-2018学年湖北省孝感市七年级（上）期末数学试卷",
+   "year": 2018,
+   "paper_type": "34",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 1.0,
+   "grade_id": 201,
+   "at": "2026-12-07T08:50:35.763111+00:00"
+  },
+  "86c2c155af34eb79d167eaaa3b508a14": {
+   "tz_id": 18292526,
+   "topicId": "cnm_050",
+   "qid": "cnm_050_q8",
+   "source": "2017-2018学年辽宁省葫芦岛市建昌县七年级（上）期末数学试卷",
+   "year": 2018,
+   "paper_type": "34",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 1.0,
+   "grade_id": 201,
+   "at": "2026-12-07T08:50:35.763776+00:00"
+  },
+  "201870bc7174584d50d51140cdb86d7e": {
+   "tz_id": 34340262,
+   "topicId": "cnm_245",
+   "qid": "cnm_245_q7",
+   "source": "2024-2025学年河南省洛阳市伊川县英才中学九年级（上）第一次月考数学试卷",
+   "year": 2025,
+   "paper_type": "36",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 401,
+   "at": "2026-12-07T08:50:38.977719+00:00"
+  },
+  "26b22efd3a0267d23c2dfa3eff0f4448": {
+   "tz_id": 34550084,
+   "topicId": "cnm_245",
+   "qid": "cnm_245_q8",
+   "source": "2024-2025学年广东省惠州一中教育集团九年级（上）期中数学试卷",
+   "year": 2025,
+   "paper_type": "35",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 401,
+   "at": "2026-12-07T08:50:38.978256+00:00"
   }
  },
  "runs": [
@@ -11360,6 +11456,20 @@
     "latex-array": 7,
     "type:多选题": 5,
     "no-explanation": 38,
+    "choice-dup": 2,
+    "choice-arity": 1
+   },
+   "quota_remaining": 4
+  },
+  {
+   "at": "2026-12-07T08:50:43.363063+00:00",
+   "budget": 145,
+   "spent": 146,
+   "imported": 8,
+   "skipped": {
+    "latex-array": 7,
+    "type:多选题": 5,
+    "no-explanation": 28,
     "choice-dup": 2,
     "choice-arity": 1
    },
