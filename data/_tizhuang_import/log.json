@@ -11087,6 +11087,42 @@
    "tz_difficulty": 3.0,
    "grade_id": 201,
    "at": "2026-12-08T11:14:13.641259+00:00"
+  },
+  "0c672a46cec48d2182c10ec0db9b94a4": {
+   "tz_id": 29185079,
+   "topicId": "cnm_p238",
+   "qid": "cnm_p238_q7",
+   "source": "北师大新版五年级上册《2.4 欣赏与设计》2021年同步练习卷（2）",
+   "year": 2021,
+   "paper_type": "37",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 2.0,
+   "grade_id": 151,
+   "at": "2026-12-09T11:56:18.623773+00:00"
+  },
+  "4096ffe1eee1110720b572f95c7ad290": {
+   "tz_id": 29185083,
+   "topicId": "cnm_p238",
+   "qid": "cnm_p238_q8",
+   "source": "北师大新版五年级上册《2.4 欣赏与设计》2021年同步练习卷（2）",
+   "year": 2021,
+   "paper_type": "37",
+   "tz_question_type": "判断题",
+   "tz_difficulty": 2.0,
+   "grade_id": 151,
+   "at": "2026-12-09T11:56:18.624110+00:00"
+  },
+  "2e60e285dd70ec67adca3671a1fffaf0": {
+   "tz_id": 34792713,
+   "topicId": "cnm_051",
+   "qid": "cnm_051_q8",
+   "source": "2023-2024学年河北省保定十七中七年级（上）期中数学试卷",
+   "year": 2024,
+   "paper_type": "35",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 201,
+   "at": "2026-12-09T11:56:50.414317+00:00"
   }
  },
  "runs": [
@@ -11512,6 +11548,20 @@
     "choice-arity": 1
    },
    "quota_remaining": 5
+  },
+  {
+   "at": "2026-12-09T11:57:05.745664+00:00",
+   "budget": 145,
+   "spent": 148,
+   "imported": 3,
+   "skipped": {
+    "no-explanation": 28,
+    "latex-array": 3,
+    "type:多选题": 1,
+    "choice-dup": 2,
+    "choice-arity": 1
+   },
+   "quota_remaining": 2
   }
  ]
 }
