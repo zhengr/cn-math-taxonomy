@@ -11123,6 +11123,30 @@
    "tz_difficulty": 2.0,
    "grade_id": 201,
    "at": "2026-12-09T11:56:50.414317+00:00"
+  },
+  "e788d1d6f2b37695dcd33a5781123217": {
+   "tz_id": 5542023,
+   "topicId": "cnm_052",
+   "qid": "cnm_052_q6",
+   "source": "2012年北师大版初中数学七年级上4.6垂直练习卷（解析版）",
+   "year": 2012,
+   "paper_type": "37",
+   "tz_question_type": "判断题",
+   "tz_difficulty": 3.0,
+   "grade_id": 201,
+   "at": "2026-12-10T14:51:24.657729+00:00"
+  },
+  "b5b21ea50d266168ca44ecb8558142b4": {
+   "tz_id": 5542075,
+   "topicId": "cnm_052",
+   "qid": "cnm_052_q7",
+   "source": "2012年北师大版初中数学七年级上4.6垂直练习卷（解析版）",
+   "year": 2012,
+   "paper_type": "37",
+   "tz_question_type": "判断题",
+   "tz_difficulty": 3.0,
+   "grade_id": 201,
+   "at": "2026-12-10T14:51:24.658219+00:00"
   }
  },
  "runs": [
@@ -11562,6 +11586,20 @@
     "choice-arity": 1
    },
    "quota_remaining": 2
+  },
+  {
+   "at": "2026-12-10T14:51:34.116573+00:00",
+   "budget": 145,
+   "spent": 147,
+   "imported": 2,
+   "skipped": {
+    "no-explanation": 28,
+    "latex-array": 6,
+    "type:多选题": 1,
+    "choice-dup": 2,
+    "choice-arity": 1
+   },
+   "quota_remaining": 3
   }
  ]
 }
