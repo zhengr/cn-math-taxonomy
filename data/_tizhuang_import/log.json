@@ -11147,6 +11147,42 @@
    "tz_difficulty": 3.0,
    "grade_id": 201,
    "at": "2026-12-10T14:51:24.658219+00:00"
+  },
+  "c5c988588a854106c82aa1ff8be19973": {
+   "tz_id": 17235727,
+   "topicId": "cnm_052",
+   "qid": "cnm_052_q8",
+   "source": "2015-2016学年山东省济南市章丘市宁埠中学七年级（上）第一次月考数学试卷",
+   "year": 2016,
+   "paper_type": "36",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 1.0,
+   "grade_id": 201,
+   "at": "2026-12-11T15:41:49.768204+00:00"
+  },
+  "02b5b6825ff2e560abc4964ed64c0792": {
+   "tz_id": 29652941,
+   "topicId": "cnm_h187",
+   "qid": "cnm_h187_q5",
+   "source": "2016-2017学年广东省茂名市化州市六年级（上）期中数学试卷",
+   "year": 2016,
+   "paper_type": "35",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 2.0,
+   "grade_id": 30100,
+   "at": "2026-12-11T15:42:00.877774+00:00"
+  },
+  "f855290842077df7dcf2701ec75b6dc1": {
+   "tz_id": 29652943,
+   "topicId": "cnm_h187",
+   "qid": "cnm_h187_q6",
+   "source": "2016-2017学年广东省茂名市化州市六年级（上）期中数学试卷",
+   "year": 2016,
+   "paper_type": "35",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 2.0,
+   "grade_id": 30100,
+   "at": "2026-12-11T15:42:00.878405+00:00"
   }
  },
  "runs": [
@@ -11600,6 +11636,20 @@
     "choice-arity": 1
    },
    "quota_remaining": 3
+  },
+  {
+   "at": "2026-12-11T15:42:07.850976+00:00",
+   "budget": 145,
+   "spent": 146,
+   "imported": 3,
+   "skipped": {
+    "latex-array": 7,
+    "type:多选题": 3,
+    "no-explanation": 27,
+    "choice-dup": 2,
+    "choice-arity": 1
+   },
+   "quota_remaining": 4
   }
  ]
 }
