@@ -11183,6 +11183,30 @@
    "tz_difficulty": 2.0,
    "grade_id": 30100,
    "at": "2026-12-11T15:42:00.878405+00:00"
+  },
+  "81a24a6f3a351dbf570dbe83dc4f5ebc": {
+   "tz_id": 18295968,
+   "topicId": "cnm_053",
+   "qid": "cnm_053_q6",
+   "source": "2017-2018学年天津市蓟县七年级（上）期末数学试卷",
+   "year": 2018,
+   "paper_type": "34",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 1.0,
+   "grade_id": 201,
+   "at": "2026-12-12T15:04:18.484927+00:00"
+  },
+  "d3920d97472270f59e5c9c2d97a34c6a": {
+   "tz_id": 18295975,
+   "topicId": "cnm_053",
+   "qid": "cnm_053_q7",
+   "source": "2017-2018学年天津市蓟县七年级（上）期末数学试卷",
+   "year": 2018,
+   "paper_type": "34",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 4.0,
+   "grade_id": 201,
+   "at": "2026-12-12T15:04:18.486069+00:00"
   }
  },
  "runs": [
@@ -11650,6 +11674,20 @@
     "choice-arity": 1
    },
    "quota_remaining": 4
+  },
+  {
+   "at": "2026-12-12T15:04:31.189387+00:00",
+   "budget": 145,
+   "spent": 147,
+   "imported": 2,
+   "skipped": {
+    "latex-array": 5,
+    "type:多选题": 5,
+    "no-explanation": 26,
+    "choice-dup": 2,
+    "choice-arity": 1
+   },
+   "quota_remaining": 3
   }
  ]
 }
