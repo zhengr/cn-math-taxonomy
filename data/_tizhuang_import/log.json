@@ -11219,6 +11219,30 @@
    "tz_difficulty": 3.0,
    "grade_id": 201,
    "at": "2026-12-13T13:49:38.210002+00:00"
+  },
+  "931ec9369134d7a98077c859bfca8c7b": {
+   "tz_id": 29652945,
+   "topicId": "cnm_h186",
+   "qid": "cnm_h186_q5",
+   "source": "2016-2017学年广东省茂名市化州市六年级（上）期中数学试卷",
+   "year": 2016,
+   "paper_type": "35",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 2.0,
+   "grade_id": 30100,
+   "at": "2026-12-15T19:48:37.652274+00:00"
+  },
+  "252a2e475a7a20245045d7b4f12cc527": {
+   "tz_id": 29657731,
+   "topicId": "cnm_h186",
+   "qid": "cnm_h186_q6",
+   "source": "2014-2015学年江西省吉安市吉安县花桥学校六年级（下）期中数学试卷",
+   "year": 2015,
+   "paper_type": "35",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 2.0,
+   "grade_id": 30100,
+   "at": "2026-12-15T19:48:37.652973+00:00"
   }
  },
  "runs": [
@@ -11722,6 +11746,20 @@
    "imported": 0,
    "skipped": {
     "latex-array": 4,
+    "type:多选题": 3,
+    "no-explanation": 31,
+    "choice-dup": 2,
+    "choice-arity": 1
+   },
+   "quota_remaining": 3
+  },
+  {
+   "at": "2026-12-15T19:48:49.434734+00:00",
+   "budget": 145,
+   "spent": 147,
+   "imported": 2,
+   "skipped": {
+    "latex-array": 7,
     "type:多选题": 3,
     "no-explanation": 31,
     "choice-dup": 2,

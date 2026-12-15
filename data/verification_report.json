@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-14T14:49:23",
+  "generated_at": "2026-12-15T19:48:50",
   "source": "data/questions.json",
-  "total_questions": 13514,
+  "total_questions": 13516,
   "by_type": {
     "numeric": 2881,
-    "choice": 10518,
+    "choice": 10520,
     "self": 6,
     "short": 109
   },
   "format_errors": [],
   "auto_verified": 12012,
   "mismatch": 0,
-  "unverifiable": 1502,
+  "unverifiable": 1504,
   "unverifiable_by_type": {
-    "choice": 1316,
+    "choice": 1318,
     "self": 6,
     "short": 109,
     "numeric": 71
   },
-  "numeric_choice_total": 13399,
-  "numeric_choice_auto_verified_share": 0.8965,
+  "numeric_choice_total": 13401,
+  "numeric_choice_auto_verified_share": 0.8964,
   "mismatches": [],
   "unverifiable_ids": [
     "cnm_001_q2",
@@ -976,6 +976,8 @@
     "cnm_h184_q6",
     "cnm_h184_q7",
     "cnm_h184_q8",
+    "cnm_h186_q5",
+    "cnm_h186_q6",
     "cnm_h187_q5",
     "cnm_h187_q6",
     "cnm_h197_q5",
