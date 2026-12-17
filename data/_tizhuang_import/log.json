@@ -11766,6 +11766,20 @@
     "choice-arity": 1
    },
    "quota_remaining": 3
+  },
+  {
+   "at": "2026-12-17T06:29:13.620772+00:00",
+   "budget": 145,
+   "spent": 147,
+   "imported": 0,
+   "skipped": {
+    "latex-array": 6,
+    "type:多选题": 5,
+    "no-explanation": 30,
+    "choice-dup": 2,
+    "choice-arity": 1
+   },
+   "quota_remaining": 3
   }
  ]
 }
