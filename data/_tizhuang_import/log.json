@@ -11780,6 +11780,19 @@
     "choice-arity": 1
    },
    "quota_remaining": 3
+  },
+  {
+   "at": "2026-12-18T05:51:10.386929+00:00",
+   "budget": 145,
+   "spent": 147,
+   "imported": 0,
+   "skipped": {
+    "no-explanation": 34,
+    "latex-array": 6,
+    "choice-dup": 2,
+    "choice-arity": 1
+   },
+   "quota_remaining": 3
   }
  ]
 }
