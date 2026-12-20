@@ -11243,6 +11243,30 @@
    "tz_difficulty": 2.0,
    "grade_id": 30100,
    "at": "2026-12-15T19:48:37.652973+00:00"
+  },
+  "341682e731a4fdb128185d0c44af8d1f": {
+   "tz_id": 34973299,
+   "topicId": "cnm_p278",
+   "qid": "cnm_p278_q5",
+   "source": "2024-2025学年广东省阳江市江城区三年级（上）月考数学试卷（一）",
+   "year": 2025,
+   "paper_type": "36",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 131,
+   "at": "2026-12-20T05:33:51.196405+00:00"
+  },
+  "35ce0f9e4affb83b1f6f455f80651b75": {
+   "tz_id": 35027490,
+   "topicId": "cnm_p278",
+   "qid": "cnm_p278_q6",
+   "source": "2022-2023学年湖北省荆州市公安县三年级（上）期末数学试卷",
+   "year": 2023,
+   "paper_type": "34",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 131,
+   "at": "2026-12-20T05:33:51.196856+00:00"
   }
  },
  "runs": [
@@ -11789,6 +11813,20 @@
    "skipped": {
     "no-explanation": 34,
     "latex-array": 6,
+    "choice-dup": 2,
+    "choice-arity": 1
+   },
+   "quota_remaining": 3
+  },
+  {
+   "at": "2026-12-20T05:33:52.846577+00:00",
+   "budget": 145,
+   "spent": 147,
+   "imported": 2,
+   "skipped": {
+    "no-explanation": 32,
+    "latex-array": 6,
+    "type:多选题": 1,
     "choice-dup": 2,
     "choice-arity": 1
    },
