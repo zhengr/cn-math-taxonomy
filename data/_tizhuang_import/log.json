@@ -11267,6 +11267,54 @@
    "tz_difficulty": 2.0,
    "grade_id": 131,
    "at": "2026-12-20T05:33:51.196856+00:00"
+  },
+  "4bdc253f8a21bd051cb10808eedbd722": {
+   "tz_id": 35724952,
+   "topicId": "cnm_p092",
+   "qid": "cnm_p092_q7",
+   "source": "2022-2023学年江西省吉安市吉州区三年级（上）期末数学试卷",
+   "year": 2023,
+   "paper_type": "34",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 132,
+   "at": "2026-12-21T06:07:14.706670+00:00"
+  },
+  "4c7f6cf553c1d592d72daeb1062820f6": {
+   "tz_id": 35745083,
+   "topicId": "cnm_p092",
+   "qid": "cnm_p092_q8",
+   "source": "2021-2022学年海南省临高县三年级（上）期末数学试卷",
+   "year": 2022,
+   "paper_type": "34",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 132,
+   "at": "2026-12-21T06:07:14.707005+00:00"
+  },
+  "a1f8f9bb1cc7f4c4fb95499b2b3460fe": {
+   "tz_id": 38453425,
+   "topicId": "cnm_p278",
+   "qid": "cnm_p278_q7",
+   "source": "2022-2023学年甘肃省兰州市城关区三年级（上）期末数学试卷",
+   "year": 2023,
+   "paper_type": "34",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 131,
+   "at": "2026-12-21T06:09:01.401818+00:00"
+  },
+  "a2024ab8863005a4bbdc9be4b9935112": {
+   "tz_id": 38454626,
+   "topicId": "cnm_p278",
+   "qid": "cnm_p278_q8",
+   "source": "2022-2023学年河南省郑州市登封市三年级（下）期末数学试卷",
+   "year": 2023,
+   "paper_type": "34",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 131,
+   "at": "2026-12-21T06:09:01.402222+00:00"
   }
  },
  "runs": [
@@ -11827,6 +11875,20 @@
     "no-explanation": 32,
     "latex-array": 6,
     "type:多选题": 1,
+    "choice-dup": 2,
+    "choice-arity": 1
+   },
+   "quota_remaining": 3
+  },
+  {
+   "at": "2026-12-21T06:09:02.351711+00:00",
+   "budget": 145,
+   "spent": 147,
+   "imported": 4,
+   "skipped": {
+    "latex-array": 4,
+    "type:多选题": 3,
+    "no-explanation": 31,
     "choice-dup": 2,
     "choice-arity": 1
    },
