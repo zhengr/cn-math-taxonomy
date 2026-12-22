@@ -11315,6 +11315,54 @@
    "tz_difficulty": 2.0,
    "grade_id": 131,
    "at": "2026-12-21T06:09:01.402222+00:00"
+  },
+  "139d38e8bb3962fadfcade45628ce626": {
+   "tz_id": 33944768,
+   "topicId": "cnm_p279",
+   "qid": "cnm_p279_q5",
+   "source": "2021-2022学年江苏省南京市鼓楼区三年级（上）期末数学试卷",
+   "year": 2022,
+   "paper_type": "34",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 131,
+   "at": "2026-12-22T07:01:15.470107+00:00"
+  },
+  "2c414413f1fdb19bb4e57fbe7bb25e80": {
+   "tz_id": 34725491,
+   "topicId": "cnm_p279",
+   "qid": "cnm_p279_q6",
+   "source": "2021-2022学年江苏省盐城市第一小学教育集团三年级（上）期中数学试卷",
+   "year": 2022,
+   "paper_type": "35",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 131,
+   "at": "2026-12-22T07:01:15.470737+00:00"
+  },
+  "0595f0d420c9c4f2c2d39fa129af96fb": {
+   "tz_id": 18540413,
+   "topicId": "cnm_127",
+   "qid": "cnm_127_q5",
+   "source": "复旦中学初二年级第一次段考(数学)",
+   "year": 2017,
+   "paper_type": "37",
+   "tz_question_type": "选择题",
+   "tz_difficulty": 4.0,
+   "grade_id": 301,
+   "at": "2026-12-22T07:01:39.024285+00:00"
+  },
+  "1cba2c00e0bb2a823e19b6678943eccb": {
+   "tz_id": 34233682,
+   "topicId": "cnm_127",
+   "qid": "cnm_127_q6",
+   "source": "2024-2025学年陕西师大附中八年级（上）开学数学试卷",
+   "year": 2025,
+   "paper_type": "37",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 2.0,
+   "grade_id": 301,
+   "at": "2026-12-22T07:01:39.025274+00:00"
   }
  },
  "runs": [
@@ -11889,6 +11937,20 @@
     "latex-array": 4,
     "type:多选题": 3,
     "no-explanation": 31,
+    "choice-dup": 2,
+    "choice-arity": 1
+   },
+   "quota_remaining": 3
+  },
+  {
+   "at": "2026-12-22T07:01:39.025286+00:00",
+   "budget": 145,
+   "spent": 147,
+   "imported": 4,
+   "skipped": {
+    "no-explanation": 34,
+    "latex-array": 6,
+    "type:多选题": 2,
     "choice-dup": 2,
     "choice-arity": 1
    },
