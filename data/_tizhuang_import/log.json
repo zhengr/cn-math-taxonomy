@@ -11363,6 +11363,54 @@
    "tz_difficulty": 2.0,
    "grade_id": 301,
    "at": "2026-12-22T07:01:39.025274+00:00"
+  },
+  "37ad03d24ccc636e5f9078ddc52a46f1": {
+   "tz_id": 35086220,
+   "topicId": "cnm_p279",
+   "qid": "cnm_p279_q7",
+   "source": "2021-2022学年福建省福州市台江区三年级（上）期末数学试卷",
+   "year": 2022,
+   "paper_type": "34",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 3.0,
+   "grade_id": 131,
+   "at": "2026-12-23T06:28:26.990801+00:00"
+  },
+  "3df9931c6b78f556c95eb9831e2f61c0": {
+   "tz_id": 35285580,
+   "topicId": "cnm_p279",
+   "qid": "cnm_p279_q8",
+   "source": "2023-2024学年浙江省杭州市余杭区三年级（上）期末数学试卷",
+   "year": 2024,
+   "paper_type": "34",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 3.0,
+   "grade_id": 131,
+   "at": "2026-12-23T06:28:26.991121+00:00"
+  },
+  "327a584f568a9d8dad71c81db9828d74": {
+   "tz_id": 34922138,
+   "topicId": "cnm_127",
+   "qid": "cnm_127_q7",
+   "source": "2023-2024学年湖北省恩施州来凤实验中学八年级（上）第一次月考数学试卷",
+   "year": 2024,
+   "paper_type": "36",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 3.0,
+   "grade_id": 301,
+   "at": "2026-12-23T06:28:50.666137+00:00"
+  },
+  "39a3c351bd35319c74eb6c55554f3970": {
+   "tz_id": 35148181,
+   "topicId": "cnm_127",
+   "qid": "cnm_127_q8",
+   "source": "2023-2024学年湖北省十堰二中八年级（上）月考数学试卷（10月份）",
+   "year": 2024,
+   "paper_type": "36",
+   "tz_question_type": "单选题",
+   "tz_difficulty": 3.0,
+   "grade_id": 301,
+   "at": "2026-12-23T06:28:50.666515+00:00"
   }
  },
  "runs": [
@@ -11951,6 +11999,20 @@
     "no-explanation": 34,
     "latex-array": 6,
     "type:多选题": 2,
+    "choice-dup": 2,
+    "choice-arity": 1
+   },
+   "quota_remaining": 3
+  },
+  {
+   "at": "2026-12-23T06:28:50.666524+00:00",
+   "budget": 145,
+   "spent": 147,
+   "imported": 4,
+   "skipped": {
+    "latex-array": 7,
+    "type:多选题": 5,
+    "no-explanation": 32,
     "choice-dup": 2,
     "choice-arity": 1
    },

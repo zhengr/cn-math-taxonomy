@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-22T07:01:41",
+  "generated_at": "2026-12-23T06:28:51",
   "source": "data/questions.json",
-  "total_questions": 13526,
+  "total_questions": 13530,
   "by_type": {
     "numeric": 2881,
-    "choice": 10530,
+    "choice": 10534,
     "self": 6,
     "short": 109
   },
   "format_errors": [],
   "auto_verified": 12012,
   "mismatch": 0,
-  "unverifiable": 1514,
+  "unverifiable": 1518,
   "unverifiable_by_type": {
-    "choice": 1328,
+    "choice": 1332,
     "self": 6,
     "short": 109,
     "numeric": 71
   },
-  "numeric_choice_total": 13411,
-  "numeric_choice_auto_verified_share": 0.8957,
+  "numeric_choice_total": 13415,
+  "numeric_choice_auto_verified_share": 0.8954,
   "mismatches": [],
   "unverifiable_ids": [
     "cnm_001_q2",
@@ -417,6 +417,8 @@
     "cnm_127_q3",
     "cnm_127_q5",
     "cnm_127_q6",
+    "cnm_127_q7",
+    "cnm_127_q8",
     "cnm_128_q2",
     "cnm_129_q1",
     "cnm_129_q3",
@@ -1535,7 +1537,9 @@
     "cnm_p278_q7",
     "cnm_p278_q8",
     "cnm_p279_q5",
-    "cnm_p279_q6"
+    "cnm_p279_q6",
+    "cnm_p279_q7",
+    "cnm_p279_q8"
   ],
   "second_pass": {
     "method": "独立第二遍复核（盲解）：由 Claude 子任务在看不到 answer / explanation / verify / 原作者推导的情况下重新解题，答案用 scripts/second_pass.py compare 与题库逐题比对，不一致的由我用 Python 精确计算裁决；解题者的工具调用记录已核对，只读过自己的 blind 文件。",
