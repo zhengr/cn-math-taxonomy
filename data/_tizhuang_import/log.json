@@ -12079,6 +12079,16 @@
     "choice-arity": 1
    },
    "quota_remaining": 3
+  },
+  {
+   "at": "2026-12-25T06:54:31.767001+00:00",
+   "budget": 595,
+   "spent": 595,
+   "imported": 0,
+   "skipped": {
+    "no-explanation": 481
+   },
+   "quota_remaining": 102
   }
  ]
 }
