@@ -12122,6 +12122,17 @@
     "fig-ref": 1
    },
    "quota_remaining": 105
+  },
+  {
+   "at": "2026-12-30T07:09:08.791085+00:00",
+   "budget": 595,
+   "spent": 595,
+   "imported": 0,
+   "skipped": {
+    "no-explanation": 480,
+    "fig-ref": 3
+   },
+   "quota_remaining": 102
   }
  ]
 }
